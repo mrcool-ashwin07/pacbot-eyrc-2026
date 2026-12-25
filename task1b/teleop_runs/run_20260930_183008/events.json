@@ -1,0 +1,2571 @@
+[
+  {
+    "timestamp": 3.0810006137471646e-06,
+    "event": "EXPERIMENT_START",
+    "note": "Continuous raw sensor logging started",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 0.0011162819992023287,
+    "event": "CALIBRATION_START",
+    "note": "Robot stationary; raw logging is active",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 8.002162099000998,
+    "event": "CALIBRATION_END",
+    "note": "Stationary calibration finished",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 138.15824337400045,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 142.27379173200097,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 145.68966780200026,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 161.04089959299927,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 161.26860735599985,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 166.01228247899962,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 169.71195361399987,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 186.96786082499966,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 187.1437747279997,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 192.49876574299924,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 192.8992257179998,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 195.09966253499988,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 195.15491036899948,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 198.59486695399937,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 201.3355536220006,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 202.7829058770003,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 204.80703682000058,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 205.98262043899922,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 212.24221594399933,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 213.3345068109993,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 214.15467766300026,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 217.38658453300013,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 217.66242571600014,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 219.11055995300012,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 219.35435878600038,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 221.7780221590001,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 223.44586605900076,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 231.66942584500066,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 234.46880653799963,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 235.88766320600007,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 239.4730715450005,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 241.32131160400058,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 242.3926213020004,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 243.50452448400029,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 244.11304106600073,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 253.332159642001,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 256.1442672810008,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 257.3277780169992,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 297.14979276300073,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 297.55761467400043,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 301.8262517710009,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 304.33742845100096,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 322.2255687809993,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 325.5136054449995,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 326.8778167010005,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 329.353415046,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 330.77303798899993,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 331.62126579899996,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 332.7286443240009,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 333.8731468349997,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 335.16908977000094,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 336.18940230599947,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 339.90025866699943,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 340.24517533200014,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 341.1008733939998,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 341.28080316900014,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 341.8486369180009,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 341.9838235980005,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 342.92439341799945,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 342.94030725599987,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 343.54068192900013,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 345.4487941160005,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 345.6441904679996,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 346.1561565100001,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 346.2958350780009,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 346.74429338200025,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 346.9043987740006,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 347.42506841199975,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 347.5407667510008,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 347.96056097899964,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 348.0685796510006,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 348.6226674949994,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 348.7069698409996,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 349.26064979200055,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 349.3761847620008,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 350.7051604160006,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 351.5086887870002,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 352.112721290001,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 352.2927242900005,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 352.8455385190009,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 353.004204719,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 362.27946299500036,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 365.1067993500001,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 376.65044348599986,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 377.3827329100004,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 378.8440292760006,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 379.77763687100014,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 385.6347702740004,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 390.3630849460005,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 391.9444638919995,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 397.4767634990003,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 397.7851624970008,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 398.6745867949994,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 404.67504386200017,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 405.2158323170006,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 406.28076639699975,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 406.95658483700026,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 410.8402436560009,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 411.7924729839997,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 418.7500623809992,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 420.695524236,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 425.23801271699995,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 426.26294132099974,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 439.2473899779998,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 440.09670358199946,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 441.11281975699967,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 442.30488578900076,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 446.8361486039994,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 449.097487336001,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 452.5113829109996,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 453.99628278400087,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 464.4179512339997,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 465.9107738750008,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 467.3318215599993,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 468.11660698299966,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 468.6602218730004,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 471.16962919599973,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 473.3042361280004,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 474.23939267900096,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 475.1516829310003,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 476.448569528,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 478.5129905800004,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 479.698022777,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 481.0148554110001,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 485.1366317230004,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 489.6192145389996,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 490.63134017599987,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 491.94845345199974,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 492.15214976900097,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 493.1608774760007,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 493.2521570659992,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 495.2612792710006,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 495.2686197059993,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 496.4098998440004,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 497.1187840729999,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 499.7512692399996,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 502.912710048,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 510.1787326390004,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 512.3601048620003,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 518.0789099100002,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 519.066992985001,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 522.4968255900003,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 526.7261173379993,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 527.0384050680004,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 528.2065403600009,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 533.3042960479997,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 534.5285004470006,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 539.7262328840006,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 541.2865917899999,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 547.1044503730009,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 548.2051133669993,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 553.1151036829997,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 557.8327402159994,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 574.0497136850008,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 574.6577065309993,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 576.2415460899992,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 577.8222726380009,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 580.8111318230003,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 583.972457373,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 585.3327261720005,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 585.7806830209993,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 586.5891098659995,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 587.3932138550008,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 594.4266033330005,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 595.5474442899995,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 599.0797674959995,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 600.0843228140002,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 600.808042396,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 601.8329517109996,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 603.7609467530001,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 605.2212720309999,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 606.0732012019998,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 607.7294251610001,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 609.6176564449997,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 611.4629914470006,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 614.0947399819997,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 616.5716847719996,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 619.2603991600008,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 619.8571021980006,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 623.1853189400008,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 628.5585777680008,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 629.5706639969994,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 633.0118471660007,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 634.2636469820009,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 636.2124533730002,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 637.9205098410002,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 641.8252117320008,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 642.6456473910002,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 644.1419610739995,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 645.4583900920006,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 647.634534406001,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 651.5715963889998,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 652.9394836690008,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 660.9491407669993,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 661.8455547739995,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 664.0581596890006,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 672.323508503001,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 673.1875312669999,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 674.5838507869994,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 675.4278504310005,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 676.3841879409993,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 677.692004167,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 679.7164219440001,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 681.9692145320005,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 682.6092882550001,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 683.1449093520005,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 684.1888816930004,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 686.0739533079995,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 687.2615768260002,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 689.6385307950004,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 691.1145079960006,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 693.0105932379993,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 693.7547539049992,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 694.2112176900009,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 695.9351338270008,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 697.1237552530001,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 702.008748358001,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 703.8411798439993,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 704.2570407889998,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 706.1053094639992,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 709.8696355949996,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 710.9457316499993,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 714.1899829390004,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 716.2952497789993,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 716.686778532001,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 719.7122704699996,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 721.9118211860005,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 723.5563072240002,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 730.4252632429998,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 733.3261496960004,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 733.6053470250008,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 735.1621402000001,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 737.3939927179999,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 740.6743820600004,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 741.4388023669999,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 742.4383373130004,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 742.9190691589993,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 743.5070948299999,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 745.198901234,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 745.911391863001,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 748.4078236870009,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 753.8520310429994,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 754.3437970039995,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 757.7851002520001,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 761.1375588589999,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 763.4735199959996,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 764.1303014410005,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 768.7949500949999,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 769.118672527,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 770.3626395659994,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 772.4030727509999,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 774.0548530569995,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 778.0959858330007,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 779.5041822090006,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 787.1653907759992,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 788.0485558580003,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 791.7139698270003,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 792.8218186890008,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 794.2541631759996,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 795.5466043760007,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 797.3063694100001,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 798.1022525640001,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 801.9787551539994,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 803.3309683280004,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 804.5988687259996,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 805.3551342709998,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 805.9952571089998,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 808.1594737300002,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 812.0166374149994,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 813.6242135169996,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 814.9081514600002,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 815.416709739,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 821.8412133069996,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 822.9695431220007,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 827.7614234970006,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 828.6859245350006,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 832.3781127660004,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 834.9028239899999,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 835.1263805319995,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 836.3133195070004,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 841.7989706419994,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 842.2552558890002,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 847.6678338559996,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 849.0360952080009,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 858.288794262,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 858.9809226359994,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 863.0855599820006,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 863.9301844429992,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 865.8677164359997,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 867.0961560239994,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 873.3610718529999,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 875.3486897319999,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 875.7071520970003,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 877.5823991569996,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 881.1324880770007,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 882.5049296510006,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 885.7813160090009,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 886.8510941620007,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 888.1921348449996,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 888.7302570089996,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 894.2542365429999,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 895.1083371719997,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 900.1108373030002,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 900.9609149240005,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 904.9333021180009,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 906.3063774540005,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 910.44765362,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 910.766853694,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 917.0410549570006,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 918.8461235699997,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 922.2613033790003,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 922.5322511310005,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 926.5349464440005,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 928.4526801770007,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 930.837270905,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 931.3767731150001,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 933.3498213790008,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 936.4180254929997,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 938.2726371989993,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 938.7793231750002,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 943.9849354170001,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 946.4591462400003,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 947.905110052001,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 950.6387975409998,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 952.6404638509994,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 956.1488463639998,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 956.4749723530003,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 961.4639139499996,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 963.7258240369993,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 965.7882322179994,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 966.5476055210002,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 968.1301253799993,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 969.9047394019999,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 970.1846458840009,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 975.3204549080001,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 976.5909593779998,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 978.8062671780008,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 979.3009952810007,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 981.9556452239995,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 982.4597203520007,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 983.866183778,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 984.9415939459996,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 988.6070889929997,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 989.9457633420006,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 990.8888213999999,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 991.3408631040002,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 992.0803659110006,
+    "event": "TURN_LEFT_START",
+    "note": "A pressed - in-place rotation",
+    "left_command": -1.2,
+    "right_command": 1.2
+  },
+  {
+    "timestamp": 994.1787163169993,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 995.7814663150002,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 997.8281769360001,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 998.340777632,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 1010.99309111,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 1011.9202199600004,
+    "event": "FRONT_WALL_JUNCTION",
+    "note": "Manual marker: stopped before junction/turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 1014.1109695600007,
+    "event": "TURN_START_MARK",
+    "note": "Manual marker",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 1014.4153798900006,
+    "event": "TURN_RIGHT_START",
+    "note": "D pressed - in-place rotation",
+    "left_command": 1.2,
+    "right_command": -1.2
+  },
+  {
+    "timestamp": 1018.8204958829992,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 1019.1201456180006,
+    "event": "TURN_END_STRAIGHT",
+    "note": "Manual marker: robot straight after turn",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 1029.7909333829994,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 1031.5662800230002,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 1033.3843013280002,
+    "event": "FORWARD_START",
+    "note": "W pressed",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 1034.80427384,
+    "event": "CENTERED",
+    "note": "Manual marker: robot judged centered",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 1039.7901676239999,
+    "event": "EXIT_MARK",
+    "note": "Manual marker: exit reached",
+    "left_command": 2.5,
+    "right_command": 2.5
+  },
+  {
+    "timestamp": 1040.2025839929993,
+    "event": "STOP",
+    "note": "SPACE_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  },
+  {
+    "timestamp": 1073.284802581,
+    "event": "STOP",
+    "note": "QUIT_STOP",
+    "left_command": 0.0,
+    "right_command": 0.0
+  }
+]

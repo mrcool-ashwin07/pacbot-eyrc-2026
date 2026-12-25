@@ -1,5 +1,20 @@
-task_*_launch
+# Competition binaries, shared libraries & evaluators
+*_launch
+*_eval
+task0_eval
+lib/
+*.so
+*.so.*
+
+# Sealed evaluation outputs & submission zips
 result.json
+result.yaml
 *.zip
+
+# Python cache & OS clutter
 __pycache__/
 *.pyc
+.DS_Store
+
+# Large raw sensor logs (over GitHub 100 MB limit)
+raw_sensor_data.csv

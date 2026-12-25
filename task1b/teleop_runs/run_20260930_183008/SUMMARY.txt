@@ -1,0 +1,393 @@
+PACBOT TELEOP DATA COLLECTION
+============================
+
+Run ID: 20260930_183008
+Total samples: 960499
+
+STATIONARY CALIBRATION
+----------------------
+FL       mean=0.099991000 median=0.099991000 std=0.000000000 min=0.099991000 max=0.099991000
+FR       mean=0.100009000 median=0.100009000 std=0.000000000 min=0.100009000 max=0.100009000
+SL       mean=0.259990000 median=0.259990000 std=0.000000000 min=0.259990000 max=0.259990000
+SR       mean=0.259979145 median=0.259979000 std=0.000000352 min=0.259979000 max=0.259980000
+GYRO_Z   mean=0.000001000 median=0.000001000 std=0.000000000 min=0.000001000 max=0.000001000
+DT       mean=0.002000000 median=0.002000000 std=0.000000000 min=0.002000000 max=0.002000000
+
+ALL RUN DATA
+------------
+FL       mean=43588.220158165 median=0.116818000 std=272289.176533974 min=0.058548000 max=93725356.615152001
+FR       mean=2053.816575197 median=0.106077000 std=250708.141135374 min=0.070221000 max=129735340.516280994
+SL       mean=1.038596680 median=0.259995000 std=3.353438897 min=0.082438000 max=264.968501000
+SR       mean=1.034107325 median=0.259979000 std=3.354433667 min=0.077931000 max=264.884749000
+GYRO_Z   mean=-0.000167400 median=-0.000000000 std=0.134301425 min=-0.964897000 max=1.010837000
+DT       mean=0.002000000 median=0.002000000 std=0.000000000 min=0.002000000 max=0.002000000
+
+EVENTS
+------
+0.000s  EXPERIMENT_START  Continuous raw sensor logging started
+0.001s  CALIBRATION_START  Robot stationary; raw logging is active
+8.002s  CALIBRATION_END  Stationary calibration finished
+138.158s  FORWARD_START  W pressed
+142.274s  STOP  SPACE_STOP
+145.690s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+161.041s  TURN_LEFT_START  A pressed - in-place rotation
+161.269s  TURN_START_MARK  Manual marker
+166.012s  STOP  SPACE_STOP
+169.712s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+186.968s  TURN_RIGHT_START  D pressed - in-place rotation
+187.144s  STOP  SPACE_STOP
+192.499s  TURN_RIGHT_START  D pressed - in-place rotation
+192.899s  STOP  SPACE_STOP
+195.100s  TURN_RIGHT_START  D pressed - in-place rotation
+195.155s  STOP  SPACE_STOP
+198.595s  FORWARD_START  W pressed
+201.336s  STOP  SPACE_STOP
+202.783s  TURN_LEFT_START  A pressed - in-place rotation
+204.807s  TURN_RIGHT_START  D pressed - in-place rotation
+205.983s  STOP  SPACE_STOP
+212.242s  TURN_RIGHT_START  D pressed - in-place rotation
+213.335s  TURN_LEFT_START  A pressed - in-place rotation
+214.155s  STOP  SPACE_STOP
+217.387s  TURN_LEFT_START  A pressed - in-place rotation
+217.662s  STOP  SPACE_STOP
+219.111s  TURN_RIGHT_START  D pressed - in-place rotation
+219.354s  STOP  SPACE_STOP
+221.778s  FORWARD_START  W pressed
+223.446s  STOP  SPACE_STOP
+231.669s  CENTERED  Manual marker: robot judged centered
+234.469s  FORWARD_START  W pressed
+235.888s  CENTERED  Manual marker: robot judged centered
+239.473s  STOP  SPACE_STOP
+241.321s  TURN_LEFT_START  A pressed - in-place rotation
+242.393s  STOP  SPACE_STOP
+243.505s  TURN_RIGHT_START  D pressed - in-place rotation
+244.113s  STOP  SPACE_STOP
+253.332s  FORWARD_START  W pressed
+256.144s  STOP  SPACE_STOP
+257.328s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+297.150s  TURN_RIGHT_START  D pressed - in-place rotation
+297.558s  TURN_START_MARK  Manual marker
+301.826s  STOP  SPACE_STOP
+304.337s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+322.226s  FORWARD_START  W pressed
+325.514s  STOP  SPACE_STOP
+326.878s  TURN_LEFT_START  A pressed - in-place rotation
+329.353s  TURN_RIGHT_START  D pressed - in-place rotation
+330.773s  STOP  SPACE_STOP
+331.621s  FORWARD_START  W pressed
+332.729s  TURN_RIGHT_START  D pressed - in-place rotation
+333.873s  STOP  SPACE_STOP
+335.169s  TURN_LEFT_START  A pressed - in-place rotation
+336.189s  STOP  SPACE_STOP
+339.900s  FORWARD_START  W pressed
+340.245s  STOP  SPACE_STOP
+341.101s  FORWARD_START  W pressed
+341.281s  STOP  SPACE_STOP
+341.849s  FORWARD_START  W pressed
+341.984s  STOP  SPACE_STOP
+342.924s  STOP  SPACE_STOP
+342.940s  FORWARD_START  W pressed
+343.541s  STOP  SPACE_STOP
+345.449s  TURN_RIGHT_START  D pressed - in-place rotation
+345.644s  STOP  SPACE_STOP
+346.156s  TURN_RIGHT_START  D pressed - in-place rotation
+346.296s  STOP  SPACE_STOP
+346.744s  TURN_RIGHT_START  D pressed - in-place rotation
+346.904s  STOP  SPACE_STOP
+347.425s  TURN_RIGHT_START  D pressed - in-place rotation
+347.541s  STOP  SPACE_STOP
+347.961s  TURN_RIGHT_START  D pressed - in-place rotation
+348.069s  STOP  SPACE_STOP
+348.623s  TURN_RIGHT_START  D pressed - in-place rotation
+348.707s  STOP  SPACE_STOP
+349.261s  STOP  SPACE_STOP
+349.376s  TURN_RIGHT_START  D pressed - in-place rotation
+350.705s  TURN_LEFT_START  A pressed - in-place rotation
+351.509s  STOP  SPACE_STOP
+352.113s  TURN_LEFT_START  A pressed - in-place rotation
+352.293s  STOP  SPACE_STOP
+352.846s  TURN_LEFT_START  A pressed - in-place rotation
+353.004s  STOP  SPACE_STOP
+362.279s  CENTERED  Manual marker: robot judged centered
+365.107s  FORWARD_START  W pressed
+376.650s  CENTERED  Manual marker: robot judged centered
+377.383s  CENTERED  Manual marker: robot judged centered
+378.844s  CENTERED  Manual marker: robot judged centered
+379.778s  CENTERED  Manual marker: robot judged centered
+385.635s  CENTERED  Manual marker: robot judged centered
+390.363s  STOP  SPACE_STOP
+391.944s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+397.477s  TURN_LEFT_START  A pressed - in-place rotation
+397.785s  TURN_START_MARK  Manual marker
+398.675s  STOP  SPACE_STOP
+404.675s  TURN_RIGHT_START  D pressed - in-place rotation
+405.216s  STOP  SPACE_STOP
+406.281s  TURN_RIGHT_START  D pressed - in-place rotation
+406.957s  TURN_START_MARK  Manual marker
+410.840s  STOP  SPACE_STOP
+411.792s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+418.750s  CENTERED  Manual marker: robot judged centered
+420.696s  FORWARD_START  W pressed
+425.238s  STOP  SPACE_STOP
+426.263s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+439.247s  TURN_LEFT_START  A pressed - in-place rotation
+440.097s  STOP  SPACE_STOP
+441.113s  TURN_RIGHT_START  D pressed - in-place rotation
+442.305s  TURN_START_MARK  Manual marker
+446.836s  STOP  SPACE_STOP
+449.097s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+452.511s  CENTERED  Manual marker: robot judged centered
+453.996s  FORWARD_START  W pressed
+464.418s  STOP  SPACE_STOP
+465.911s  TURN_RIGHT_START  D pressed - in-place rotation
+467.332s  STOP  SPACE_STOP
+468.117s  TURN_LEFT_START  A pressed - in-place rotation
+468.660s  STOP  SPACE_STOP
+471.170s  FORWARD_START  W pressed
+473.304s  STOP  SPACE_STOP
+474.239s  TURN_RIGHT_START  D pressed - in-place rotation
+475.152s  TURN_LEFT_START  A pressed - in-place rotation
+476.449s  STOP  SPACE_STOP
+478.513s  CENTERED  Manual marker: robot judged centered
+479.698s  FORWARD_START  W pressed
+481.015s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+485.137s  STOP  SPACE_STOP
+489.619s  TURN_LEFT_START  A pressed - in-place rotation
+490.631s  STOP  SPACE_STOP
+491.948s  TURN_RIGHT_START  D pressed - in-place rotation
+492.152s  STOP  SPACE_STOP
+493.161s  TURN_RIGHT_START  D pressed - in-place rotation
+493.252s  STOP  SPACE_STOP
+495.261s  STOP  SPACE_STOP
+495.269s  TURN_RIGHT_START  D pressed - in-place rotation
+496.410s  TURN_LEFT_START  A pressed - in-place rotation
+497.119s  STOP  SPACE_STOP
+499.751s  CENTERED  Manual marker: robot judged centered
+502.913s  FORWARD_START  W pressed
+510.179s  STOP  SPACE_STOP
+512.360s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+518.079s  TURN_LEFT_START  A pressed - in-place rotation
+519.067s  TURN_START_MARK  Manual marker
+522.497s  STOP  SPACE_STOP
+526.726s  TURN_LEFT_START  A pressed - in-place rotation
+527.038s  STOP  SPACE_STOP
+528.207s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+533.304s  FORWARD_START  W pressed
+534.529s  CENTERED  Manual marker: robot judged centered
+539.726s  STOP  SPACE_STOP
+541.287s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+547.104s  TURN_RIGHT_START  D pressed - in-place rotation
+548.205s  TURN_LEFT_START  A pressed - in-place rotation
+553.115s  STOP  SPACE_STOP
+557.833s  STOP  SPACE_STOP
+574.050s  TURN_RIGHT_START  D pressed - in-place rotation
+574.658s  TURN_LEFT_START  A pressed - in-place rotation
+576.242s  STOP  SPACE_STOP
+577.822s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+580.811s  FORWARD_START  W pressed
+583.972s  STOP  SPACE_STOP
+585.333s  TURN_LEFT_START  A pressed - in-place rotation
+585.781s  STOP  SPACE_STOP
+586.589s  TURN_RIGHT_START  D pressed - in-place rotation
+587.393s  STOP  SPACE_STOP
+594.427s  CENTERED  Manual marker: robot judged centered
+595.547s  FORWARD_START  W pressed
+599.080s  STOP  SPACE_STOP
+600.084s  TURN_RIGHT_START  D pressed - in-place rotation
+600.808s  TURN_LEFT_START  A pressed - in-place rotation
+601.833s  STOP  SPACE_STOP
+603.761s  CENTERED  Manual marker: robot judged centered
+605.221s  FORWARD_START  W pressed
+606.073s  CENTERED  Manual marker: robot judged centered
+607.729s  CENTERED  Manual marker: robot judged centered
+609.618s  CENTERED  Manual marker: robot judged centered
+611.463s  CENTERED  Manual marker: robot judged centered
+614.095s  CENTERED  Manual marker: robot judged centered
+616.572s  STOP  SPACE_STOP
+619.260s  FORWARD_START  W pressed
+619.857s  STOP  SPACE_STOP
+623.185s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+628.559s  TURN_RIGHT_START  D pressed - in-place rotation
+629.571s  TURN_START_MARK  Manual marker
+633.012s  STOP  SPACE_STOP
+634.264s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+636.212s  FORWARD_START  W pressed
+637.921s  CENTERED  Manual marker: robot judged centered
+641.825s  STOP  SPACE_STOP
+642.646s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+644.142s  TURN_LEFT_START  A pressed - in-place rotation
+645.458s  TURN_RIGHT_START  D pressed - in-place rotation
+647.635s  TURN_START_MARK  Manual marker
+651.572s  STOP  SPACE_STOP
+652.939s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+660.949s  FORWARD_START  W pressed
+661.846s  CENTERED  Manual marker: robot judged centered
+664.058s  CENTERED  Manual marker: robot judged centered
+672.324s  STOP  SPACE_STOP
+673.188s  TURN_RIGHT_START  D pressed - in-place rotation
+674.584s  TURN_LEFT_START  A pressed - in-place rotation
+675.428s  STOP  SPACE_STOP
+676.384s  FORWARD_START  W pressed
+677.692s  CENTERED  Manual marker: robot judged centered
+679.716s  CENTERED  Manual marker: robot judged centered
+681.969s  CENTERED  Manual marker: robot judged centered
+682.609s  STOP  SPACE_STOP
+683.145s  TURN_LEFT_START  A pressed - in-place rotation
+684.189s  TURN_RIGHT_START  D pressed - in-place rotation
+686.074s  TURN_LEFT_START  A pressed - in-place rotation
+687.262s  STOP  SPACE_STOP
+689.639s  CENTERED  Manual marker: robot judged centered
+691.115s  FORWARD_START  W pressed
+693.011s  STOP  SPACE_STOP
+693.755s  TURN_RIGHT_START  D pressed - in-place rotation
+694.211s  STOP  SPACE_STOP
+695.935s  CENTERED  Manual marker: robot judged centered
+697.124s  FORWARD_START  W pressed
+702.009s  STOP  SPACE_STOP
+703.841s  FORWARD_START  W pressed
+704.257s  STOP  SPACE_STOP
+706.105s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+709.870s  TURN_LEFT_START  A pressed - in-place rotation
+710.946s  TURN_START_MARK  Manual marker
+714.190s  STOP  SPACE_STOP
+716.295s  TURN_LEFT_START  A pressed - in-place rotation
+716.687s  STOP  SPACE_STOP
+719.712s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+721.912s  CENTERED  Manual marker: robot judged centered
+723.556s  FORWARD_START  W pressed
+730.425s  STOP  SPACE_STOP
+733.326s  TURN_LEFT_START  A pressed - in-place rotation
+733.605s  STOP  SPACE_STOP
+735.162s  CENTERED  Manual marker: robot judged centered
+737.394s  FORWARD_START  W pressed
+740.674s  STOP  SPACE_STOP
+741.439s  TURN_RIGHT_START  D pressed - in-place rotation
+742.438s  STOP  SPACE_STOP
+742.919s  TURN_LEFT_START  A pressed - in-place rotation
+743.507s  STOP  SPACE_STOP
+745.199s  CENTERED  Manual marker: robot judged centered
+745.911s  FORWARD_START  W pressed
+748.408s  STOP  SPACE_STOP
+753.852s  TURN_LEFT_START  A pressed - in-place rotation
+754.344s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+757.785s  STOP  SPACE_STOP
+761.138s  STOP  SPACE_STOP
+763.474s  TURN_LEFT_START  A pressed - in-place rotation
+764.130s  STOP  SPACE_STOP
+768.795s  TURN_LEFT_START  A pressed - in-place rotation
+769.119s  STOP  SPACE_STOP
+770.363s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+772.403s  FORWARD_START  W pressed
+774.055s  CENTERED  Manual marker: robot judged centered
+778.096s  STOP  SPACE_STOP
+779.504s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+787.165s  TURN_LEFT_START  A pressed - in-place rotation
+788.049s  TURN_START_MARK  Manual marker
+791.714s  STOP  SPACE_STOP
+792.822s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+794.254s  CENTERED  Manual marker: robot judged centered
+795.547s  FORWARD_START  W pressed
+797.306s  STOP  SPACE_STOP
+798.102s  FORWARD_START  W pressed
+801.979s  STOP  SPACE_STOP
+803.331s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+804.599s  TURN_LEFT_START  A pressed - in-place rotation
+805.355s  TURN_LEFT_START  A pressed - in-place rotation
+805.995s  TURN_RIGHT_START  D pressed - in-place rotation
+808.159s  TURN_START_MARK  Manual marker
+812.017s  STOP  SPACE_STOP
+813.624s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+814.908s  CENTERED  Manual marker: robot judged centered
+815.417s  FORWARD_START  W pressed
+821.841s  STOP  SPACE_STOP
+822.970s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+827.761s  TURN_RIGHT_START  D pressed - in-place rotation
+828.686s  TURN_START_MARK  Manual marker
+832.378s  STOP  SPACE_STOP
+834.903s  TURN_RIGHT_START  D pressed - in-place rotation
+835.126s  STOP  SPACE_STOP
+836.313s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+841.799s  FORWARD_START  W pressed
+842.255s  CENTERED  Manual marker: robot judged centered
+847.668s  STOP  SPACE_STOP
+849.036s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+858.289s  TURN_LEFT_START  A pressed - in-place rotation
+858.981s  TURN_START_MARK  Manual marker
+863.086s  STOP  SPACE_STOP
+863.930s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+865.868s  CENTERED  Manual marker: robot judged centered
+867.096s  FORWARD_START  W pressed
+873.361s  STOP  SPACE_STOP
+875.349s  FORWARD_START  W pressed
+875.707s  STOP  SPACE_STOP
+877.582s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+881.132s  TURN_LEFT_START  A pressed - in-place rotation
+882.505s  TURN_START_MARK  Manual marker
+885.781s  STOP  SPACE_STOP
+886.851s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+888.192s  CENTERED  Manual marker: robot judged centered
+888.730s  FORWARD_START  W pressed
+894.254s  STOP  SPACE_STOP
+895.108s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+900.111s  TURN_RIGHT_START  D pressed - in-place rotation
+900.961s  TURN_START_MARK  Manual marker
+904.933s  STOP  SPACE_STOP
+906.306s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+910.448s  FORWARD_START  W pressed
+910.767s  CENTERED  Manual marker: robot judged centered
+917.041s  STOP  SPACE_STOP
+918.846s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+922.261s  TURN_RIGHT_START  D pressed - in-place rotation
+922.532s  TURN_START_MARK  Manual marker
+926.535s  STOP  SPACE_STOP
+928.453s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+930.837s  CENTERED  Manual marker: robot judged centered
+931.377s  FORWARD_START  W pressed
+933.350s  CENTERED  Manual marker: robot judged centered
+936.418s  STOP  SPACE_STOP
+938.273s  FORWARD_START  W pressed
+938.779s  STOP  SPACE_STOP
+943.985s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+946.459s  TURN_LEFT_START  A pressed - in-place rotation
+947.905s  TURN_START_MARK  Manual marker
+950.639s  STOP  SPACE_STOP
+952.640s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+956.149s  FORWARD_START  W pressed
+956.475s  CENTERED  Manual marker: robot judged centered
+961.464s  STOP  SPACE_STOP
+963.726s  CENTERED  Manual marker: robot judged centered
+965.788s  FORWARD_START  W pressed
+966.548s  STOP  SPACE_STOP
+968.130s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+969.905s  TURN_START_MARK  Manual marker
+970.185s  TURN_LEFT_START  A pressed - in-place rotation
+975.320s  STOP  SPACE_STOP
+976.591s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+978.806s  TURN_RIGHT_START  D pressed - in-place rotation
+979.301s  FORWARD_START  W pressed
+981.956s  TURN_LEFT_START  A pressed - in-place rotation
+982.460s  STOP  SPACE_STOP
+983.866s  CENTERED  Manual marker: robot judged centered
+984.942s  FORWARD_START  W pressed
+988.607s  STOP  SPACE_STOP
+989.946s  CENTERED  Manual marker: robot judged centered
+990.889s  TURN_LEFT_START  A pressed - in-place rotation
+991.341s  TURN_RIGHT_START  D pressed - in-place rotation
+992.080s  TURN_LEFT_START  A pressed - in-place rotation
+994.179s  TURN_RIGHT_START  D pressed - in-place rotation
+995.781s  STOP  SPACE_STOP
+997.828s  CENTERED  Manual marker: robot judged centered
+998.341s  FORWARD_START  W pressed
+1010.993s  STOP  SPACE_STOP
+1011.920s  FRONT_WALL_JUNCTION  Manual marker: stopped before junction/turn
+1014.111s  TURN_START_MARK  Manual marker
+1014.415s  TURN_RIGHT_START  D pressed - in-place rotation
+1018.820s  STOP  SPACE_STOP
+1019.120s  TURN_END_STRAIGHT  Manual marker: robot straight after turn
+1029.791s  CENTERED  Manual marker: robot judged centered
+1031.566s  STOP  SPACE_STOP
+1033.384s  FORWARD_START  W pressed
+1034.804s  CENTERED  Manual marker: robot judged centered
+1039.790s  EXIT_MARK  Manual marker: exit reached
+1040.203s  STOP  SPACE_STOP
+1073.285s  STOP  QUIT_STOP
