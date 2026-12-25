@@ -1,0 +1,5 @@
+task_3a_launch
+result.json
+*.zip
+__pycache__/
+*.pyc
